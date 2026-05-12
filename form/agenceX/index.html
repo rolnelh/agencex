@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Agence X — Agence de communication en Afrique</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Syne:wght@400;500;600;700;800&family=Instrument+Sans:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<style>
+    body {
+        font-family: 'Inter', sans-serif;
+        background-color: #000;
+    }
+
+    .font-black {
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    .text-outline {
+        color: transparent;
+        -webkit-text-stroke: 1px rgba(255, 255, 255, 0.8);
+    }
+
+    .reveal {
+        animation: reveal 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes reveal {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+
+<body>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <a href="#" class="nav-logo">L'Agence <span>X</span></a>
+        <ul class="nav-links">
+            <li><a href="#who">À propos</a></li>
+            <li><a href="#what">Services</a></li>
+            <li><a href="#how">Méthode</a></li>
+            <li><a href="#works">Réalisations</a></li>
+        </ul>
+        <a href="#contacts" class="nav-cta">Contact</a>
+        <button class="burger" id="burger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#who" class="mob-link">À propos</a>
+        <a href="#what" class="mob-link">Services</a>
+        <a href="#how" class="mob-link">Méthode</a>
+        <a href="#works" class="mob-link">Réalisations</a>
+        <a href="#contacts" class="mob-link" style="color: var(--accent);">Contact</a>
+    </div>
+
+    <main
+        class="flex flex-col items-center justify-center min-h-[70vh] md:min-h-[85vh] text-center px-6 py-12 md:py-28">
+
+        <div class="reveal">
+            <h1
+                class="font-studio font-extrabold text-[15vw] md:text-[9vw] py-4 md:py-8 leading-[0.97] lowercase tracking-[-0.02em]">
+                <span class="text-outline">agence x</span> <br>
+                <span>studio.</span>
+            </h1>
+        </div>
+
+        <div class="reveal mt-4 md:mt-6" style="animation-delay: 0.3s;">
+            <p class="text-[9px] md:text-[11px] uppercase tracking-[0.3em] md:tracking-[0.5em] opacity-50 font-medium">
+                Petit marteau, casse gros cailloux
+            </p>
+        </div>
+
+        <div class="reveal mt-6 md:mt-4 max-w-lg" style="animation-delay: 0.5s;">
+            <p class="text-[13px] md:text-[16px] leading-relaxed opacity-70 font-light px-4">
+                Nous sommes X — l'inconnu qui, une fois trouvé, illumine votre ampoule.
+                Nous mettons créativité et talent au service du rayonnement de votre marque.
+            </p>
+        </div>
+
+        <div class="reveal mt-10 md:mt-16 flex gap-3" style="animation-delay: 0.7s;">
+            <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+            <div class="w-1.5 h-1.5 bg-white opacity-30 rounded-full"></div>
+            <div class="w-1.5 h-1.5 bg-white opacity-10 rounded-full"></div>
+        </div>
+    </main>
+
+    <style>
+        /* Animations personnalisées */
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+
+            to {
+                opacity: 0.6;
+                transform: translateY(0);
+            }
+        }
+
+        .slide-up {
+            animation: slideUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            opacity: 0;
+        }
+
+        .animate-fade-in {
+            animation: fadeIn 1.2s ease forwards;
+            opacity: 0;
+        }
+
+        .animate-fade-in-down {
+            animation: fadeInDown 1s ease-out forwards;
+        }
+
+        /* Optionnel : Un léger flottement sur le titre outline pour donner de la vie */
+        .text-outline:hover {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
+            transition: all 0.4s ease;
+            cursor: default;
+        }
+    </style>
+
+    <!-- HERO -->
+    <!-- <section class="hero">
+        <h1 class="hero-headline reveal reveal-delay-1">
+            Agence de Communication<br> <span class="span-text">Petit marteau, casse
+                <em>gros cailloux</em></span>
+        </h1>
+        <div class="hero-bottom">
+            <p class="hero-sub reveal reveal-delay-2">
+                Nous sommes X — l'inconnu qui, une fois trouvé, illumine votre ampoule.
+                Nous mettons créativité et talent au service du rayonnement de votre marque.
+            </p>
+            <a href="#who" class="hero-scroll reveal reveal-delay-3">Découvrir l'agence</a>
+        </div>
+
+        <div class="hero-marquee-wrap">
+            <div class="marquee-track" aria-hidden="true">
+                <span>Stratégie</span><span class="dot">✦</span>
+                <span>Branding</span><span class="dot">✦</span>
+                <span>Digital</span><span class="dot">✦</span>
+                <span>Offline</span><span class="dot">✦</span>
+                <span>Identité Visuelle</span><span class="dot">✦</span>
+                <span>Évènementiel</span><span class="dot">✦</span>
+                <span>Contenu</span><span class="dot">✦</span>
+                <span>Stratégie</span><span class="dot">✦</span>
+                <span>Branding</span><span class="dot">✦</span>
+                <span>Digital</span><span class="dot">✦</span>
+                <span>Offline</span><span class="dot">✦</span>
+                <span>Identité Visuelle</span><span class="dot">✦</span>
+                <span>Évènementiel</span><span class="dot">✦</span>
+                <span>Contenu</span><span class="dot">✦</span>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- WHO -->
+    <section id="who">
+        <div class="container" style="padding-top: 3rem; padding-bottom: 3rem;">
+            <p class="section-label reveal">01 — Qui sommes-nous ?</p>
+            <div class="who-inner">
+                <div>
+                    <h2 class="who-headline reveal">
+                        Nous sommes
+                        l'<em>inconnu</em>
+                        qui résout tout.
+                    </h2>
+                </div>
+                <div class="reveal reveal-delay-1">
+                    <div class="who-body">
+                        <p>Nous sommes X, cet inconnu qui fait cogiter encore et encore, mais qui lorsqu'on le comprend,
+                            illumine notre ampoule. X, cet inconnu qui, une fois trouvé, nous pousse enfin à crier
+                            Euréka.</p>
+                        <p>Nous sommes X, cet inconnu qui, placé au bon endroit, résout le problème. La somme de nos
+                            actions et de nos efforts sont mis au service du rayonnement de votre marque, de votre
+                            business, de votre entreprise.</p>
+                        <blockquote class="who-quote">
+                            Pour comprendre et trouver la solution, et si on se posait les bonnes questions ?
+                        </blockquote>
+                    </div>
+                    <div class="who-pillars" style="margin-top: 3rem;">
+                        <div class="pillar reveal reveal-delay-1">
+                            <span class="pillar-num">01</span>
+                            <h3 class="pillar-title">Les questions</h3>
+                            <p class="pillar-text">Que vos clients se posent à propos de votre entreprise.</p>
+                        </div>
+                        <div class="pillar reveal reveal-delay-2">
+                            <span class="pillar-num">02</span>
+                            <h3 class="pillar-title">Les questions</h3>
+                            <p class="pillar-text">Que nous nous posons à propos de vos besoins réels.</p>
+                        </div>
+                        <div class="pillar reveal reveal-delay-3">
+                            <span class="pillar-num">03</span>
+                            <h3 class="pillar-title">La solution</h3>
+                            <p class="pillar-text">Toujours unique, toujours sur mesure pour votre marque.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHAT -->
+    <section id="what">
+        <div class="container" style="padding-top: 3rem; padding-bottom: 3rem;">
+            <p class="section-label reveal">02 — Ce que nous faisons</p>
+            <div class="what-top">
+                <h2 class="what-headline reveal">
+                    Créativité
+                    <em>et talent</em>,<br>
+                    tous canaux.
+                </h2>
+                <p class="what-intro reveal reveal-delay-1">
+                    Pour nous, additionner virtuel et réel est un gage de réussite de votre marque.
+                    C'est pourquoi nous déployons nos variables CRÉATIVITÉ et TALENT sur l'ensemble des canaux de
+                    communication.
+                </p>
+            </div>
+            <div class="services-grid reveal reveal-delay-1">
+                <div class="service-card">
+                    <p class="service-index">01</p>
+                    <h3 class="service-name">Stratégie</h3>
+                    <span class="service-tag">#SmartandClear</span>
+                    <p class="service-desc">Nous identifions vos besoins et mettons notre créativité au service du
+                        développement de stratégies et concepts impactants pour le business.</p>
+                </div>
+                <div class="service-card">
+                    <p class="service-index">02</p>
+                    <h3 class="service-name">Branding</h3>
+                    <span class="service-tag">#Seeyouonthetop</span>
+                    <p class="service-desc">Identité visuelle, naming, charte graphique, logo ou encore packaging — nous
+                        bâtissons des marques qui marquent les esprits.</p>
+                </div>
+                <div class="service-card">
+                    <p class="service-index">03</p>
+                    <h3 class="service-name">Offline</h3>
+                    <span class="service-tag">#360</span>
+                    <p class="service-desc">Du petit écran au plus grand, d'un simple prospectus au Big Size — nous
+                        traduisons les idées publicitaires sur tous les fronts.</p>
+                </div>
+                <div class="service-card">
+                    <p class="service-index">04</p>
+                    <h3 class="service-name">Online</h3>
+                    <span class="service-tag">#AlwaysontheMove</span>
+                    <p class="service-desc">Nous créons des narrations et un contenu pour engager des audiences à
+                        travers une histoire. Le digital est pour nous une culture.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW -->
+    <section id="how">
+        <div class="container" style="padding-top: 3rem; padding-bottom: 3rem;">
+            <p class="section-label reveal">03 — La méthode X</p>
+            <div class="how-inner">
+                <div>
+                    <h2 class="how-headline reveal">
+                        La méthode
+                        <em>qui change</em>
+                        tout.
+                    </h2>
+                    <p class="how-desc reveal reveal-delay-1">
+                        Avant de vous conseiller, nous écoutons votre histoire. Vous comprendre nous aidera à mieux vous
+                        conseiller. Nous étudions les leviers psychologiques pertinents pour répondre de manière
+                        efficace à chaque problématique. Dynamisme et polyvalence — c'est notre ADN.
+                    </p>
+                </div>
+                <div class="steps">
+                    <div class="step reveal">
+                        <div class="step-num">01</div>
+                        <div>
+                            <h3 class="step-name">Conseiller</h3>
+                            <p class="step-text">Nous écoutons vos besoins, vos défis et vos objectifs. Ensuite, nous
+                                ouvrons nos oreilles et nos yeux à ce que vos clients disent et vivent au quotidien.</p>
+                        </div>
+                    </div>
+                    <div class="step reveal reveal-delay-1">
+                        <div class="step-num">02</div>
+                        <div>
+                            <h3 class="step-name">Créer</h3>
+                            <p class="step-text">Nous traitons toutes les précieuses informations recueillies lors de la
+                                phase d'écoute et en faisons une stratégie de communication pour renforcer la confiance
+                                envers votre marque.</p>
+                        </div>
+                    </div>
+                    <div class="step reveal reveal-delay-2">
+                        <div class="step-num">03</div>
+                        <div>
+                            <h3 class="step-name">Concrétiser</h3>
+                            <p class="step-text">Notre équipe polyvalente détermine les canaux sur lesquels être présent
+                                et les types de contenus les plus susceptibles d'engager vos clients et parties
+                                prenantes.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKS -->
+    <section id="works">
+        <div class="container" style="padding-top: 3rem; padding-bottom: 2rem;">
+            <p class="section-label reveal">04 — Réalisations</p>
+            <div class="works-header">
+                <h2 class="works-headline reveal">Les <em>bonnes</em> réponses.</h2>
+                <p class="reveal reveal-delay-1"
+                    style="color: rgba(245,242,237,0.4); font-size: 0.85rem; max-width: 260px; line-height: 1.7;">Un
+                    portfolio de projets impactants au service de marques ambitieuses.</p>
+            </div>
+            <div class="portfolio-grid reveal reveal-delay-1">
+                <div class="portfolio-item">
+                    <div class="portfolio-bg">
+                        <span class="portfolio-initial">
+                            <img src="https://www.petitmarteaucassegroscailloux.com/images/app/projets/28/kn8.jpg"
+                                alt="">
+                        </span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <p class="portfolio-cat">Digital</p>
+                            <p class="portfolio-pname">CAP SUD</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-bg">
+                        <span class="portfolio-initial">
+                            <img src="https://www.petitmarteaucassegroscailloux.com/images/app/projets/25/tsunamiabidjan.jpg"
+                                alt="">
+                        </span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <p class="portfolio-cat">Digital</p>
+                            <p class="portfolio-pname">ABIDJAN CAFÉ</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-bg">
+                        <span class="portfolio-initial">
+                            <img src="https://www.petitmarteaucassegroscailloux.com/images/app/projets/28/kn8.jpg"
+                                alt="">
+                        </span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <p class="portfolio-cat">Identité Visuelle</p>
+                            <p class="portfolio-pname">SIVOP</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-bg">
+                        <span class="portfolio-initial">
+                            <img src="https://www.petitmarteaucassegroscailloux.com/images/app/projets/28/kn8.jpg"
+                                alt="">
+                        </span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <p class="portfolio-cat">Digital</p>
+                            <p class="portfolio-pname">Majestic Cinema CI</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-bg">
+                        <span class="portfolio-initial">
+                            <img src="https://www.petitmarteaucassegroscailloux.com/images/app/projets/33/2467370074582269989444772878631051154179155n.jpg"
+                                alt="">
+                        </span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <p class="portfolio-cat">Évènementiel</p>
+                            <p class="portfolio-pname">Mövenpick Abidjan</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-bg">
+                        <span class="portfolio-initial">
+                            <img src="https://www.petitmarteaucassegroscailloux.com/images/app/projets/26/hkbd.jpg"
+                                alt="">
+                        </span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <p class="portfolio-cat">Évènementiel</p>
+                            <p class="portfolio-pname">Kiabi</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-bg">
+                        <span class="portfolio-initial">
+                            <img src="https://www.petitmarteaucassegroscailloux.com/images/app/projets/36/ebet.jpg"
+                                alt="">
+                        </span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <p class="portfolio-cat">Digital</p>
+                            <p class="portfolio-pname">Majestic Cinema CI</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-bg">
+                        <span class="portfolio-initial">
+                            <img src="https://www.petitmarteaucassegroscailloux.com/images/app/projets/26/kn5.jpg"
+                                alt="">
+                        </span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <p class="portfolio-cat">Évènementiel</p>
+                            <p class="portfolio-pname">Mövenpick Abidjan</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-bg">
+                        <span class="portfolio-initial">
+                            <img src="https://www.petitmarteaucassegroscailloux.com/images/app/projets/28/kn8.jpg"
+                                alt="">
+                        </span>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <div class="portfolio-info">
+                            <p class="portfolio-cat">Évènementiel</p>
+                            <p class="portfolio-pname">Kiabi</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTNERS -->
+    <section id="partners">
+        <div style="padding: 5rem 0;">
+            <p class="partners-label reveal">Ils nous font confiance — Les X-Files</p>
+            <div class="partners-scroll">
+                <div class="partners-track" aria-hidden="true">
+                    <span class="partner-name">Biogaran</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Premier Bet</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">SIVOP</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">SOCIDA</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">LOXEA</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">LEESE</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">CAP SUD</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Daddy Shop</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Kiabi</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Mon Choco</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Dip'n'Dip</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">MUPRO</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">SIPARCO</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">UADG</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Sopexa</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Biogaran</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Premier Bet</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">SIVOP</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">SOCIDA</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">LOXEA</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">LEESE</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">CAP SUD</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Daddy Shop</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Kiabi</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Mon Choco</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Dip'n'Dip</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">MUPRO</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">SIPARCO</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">UADG</span><span class="partner-sep">✦</span>
+                    <span class="partner-name">Sopexa</span><span class="partner-sep">✦</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts">
+        <div class="container" style="padding-top: 3rem; padding-bottom: 3rem;">
+            <p class="section-label reveal">05 — Parlons de votre projet</p>
+            <div class="contacts-inner">
+                <div>
+                    <h2 class="contacts-headline reveal">
+                        Contactez-nous
+                        <em>de la manière qui vous convient le mieux.</em>
+                    </h2>
+                    <div class="contact-links reveal reveal-delay-1">
+                        <a href="tel:+2250788977777" class="contact-link">
+                            <div class="contact-link-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <p class="contact-link-label">Si vous êtes pressé</p>
+                                <p class="contact-link-val">+225 88 97 77 77</p>
+                            </div>
+                        </a>
+                        <a href="#" class="contact-link">
+                            <div class="contact-link-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <p class="contact-link-label">Si vous êtes timides</p>
+                                <p class="contact-link-val">Écrivez-nous</p>
+                            </div>
+                        </a>
+                        <a href="#" class="contact-link">
+                            <div class="contact-link-icon"><i class="fa-solid fa-map-marker-alt"></i></div>
+                            <div>
+                                <p class="contact-link-label">Adresse</p>
+                                <p class="contact-link-val">Rue des bambous, Cocody Danga — Abidjan</p>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="reveal reveal-delay-2">
+                    <form class="contact-form" onsubmit="return false;">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="name">Votre nom *</label>
+                                <input type="text" id="name" placeholder="Jean Kouamé">
+                            </div>
+                            <div class="form-field">
+                                <label for="company">Entreprise</label>
+                                <input type="text" id="company" placeholder="Ma Société">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="email">E-mail *</label>
+                                <input type="email" id="email" placeholder="jean@example.com">
+                            </div>
+                            <div class="form-field">
+                                <label for="phone">Téléphone *</label>
+                                <input type="tel" id="phone" placeholder="+225 00 00 00 00">
+                            </div>
+                        </div>
+                        <div class="form-field">
+                            <label for="message">Votre message *</label>
+                            <textarea id="message" rows="5" placeholder="Parlez-nous de votre projet…"></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">Envoyer →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">L'Agence <span>X</span></div>
+        <p class="footer-copy">© 2024 L'Agence X — Tous droits réservés</p>
+        <div class="footer-social">
+            <a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+    </footer>
+
+    <script>
+        // Nav scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // Burger
+        const burger = document.getElementById('burger');
+        const mobileMenu = document.getElementById('mobileMenu');
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('open');
+            mobileMenu.classList.toggle('open');
+            document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+        });
+        document.querySelectorAll('.mob-link').forEach(link => {
+            link.addEventListener('click', () => {
+                burger.classList.remove('open');
+                mobileMenu.classList.remove('open');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // Scroll reveal
+        const reveals = document.querySelectorAll('.reveal');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        reveals.forEach(el => observer.observe(el));
+    </script>
+</body>
+
+</html>
